@@ -1,0 +1,3 @@
+ALTER TABLE provider_doctors 
+ADD COLUMN qr_photo VARCHAR(255) DEFAULT NULL,
+ADD COLUMN phonepe_number VARCHAR(50) DEFAULT NULL;

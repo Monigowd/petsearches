@@ -1,0 +1,145 @@
+/* Modern & Professional Pet Adopter Theme */
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1e40af;
+  --accent: #10b981;
+  --background: #f4f7fb;
+  --card-bg: #fff;
+  --card-radius: 1.5rem;
+  --card-shadow: 0 8px 32px rgba(30, 64, 175, 0.10);
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border: #e5e7eb;
+  --btn-radius: 2rem;
+  --btn-shadow: 0 2px 8px rgba(16,185,129,0.10);
+  --gradient: linear-gradient(120deg, #2563eb 0%, #10b981 100%);
+}
+body.adopter-modern-theme {
+  background: var(--background);
+  font-family: 'Inter', 'Montserrat', Arial, sans-serif;
+  color: var(--text-main);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.adopter-dashboard-main, .container, .profile-wrap, .requests-wrap, .favorites-container, .card, .details-table-container, .description-section {
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+.adopter-dashboard-header, .page-title, .table-title, .description-title {
+  background: var(--gradient);
+  color: #fff;
+  border-radius: var(--card-radius) var(--card-radius) 0 0;
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  box-shadow: 0 4px 24px rgba(16,185,129,0.10);
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+.adopter-dashboard-header h1, .page-title {
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin: 0 0 0.5rem 0;
+}
+.adopter-dashboard-header p, .description-text {
+  font-size: 1.15rem;
+  color: #e0f2fe;
+  margin: 0 0 1.5rem 0;
+}
+.cta-btn, .btn, .btn-primary, .btn-outline, .adopt-button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--btn-radius);
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 0.8rem 2.2rem;
+  box-shadow: var(--btn-shadow);
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+}
+.cta-btn:hover, .btn:hover, .btn-primary:hover, .adopt-button:hover {
+  background: var(--primary-dark);
+  color: #fff;
+}
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+.btn-outline:hover {
+  background: var(--primary);
+  color: #fff;
+}
+.adopter-stat-card, .adopter-category, .pet-card, .profile-wrap, .card, .details-table-container, .description-section {
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  background: var(--card-bg);
+}
+.adopter-stat-card {
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 800;
+  padding: 2rem 1.5rem;
+  margin-bottom: 1rem;
+}
+.adopter-category {
+  background: #fff;
+  color: var(--primary-dark);
+  font-weight: 700;
+  border: 2px solid var(--primary);
+  transition: background 0.2s, color 0.2s;
+}
+.adopter-category:hover {
+  background: var(--primary);
+  color: #fff;
+}
+input, select, textarea {
+  border-radius: 0.7rem;
+  border: 1px solid var(--border);
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  background: #f9fafb;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: #fff;
+}
+.table, .animated-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 0.7rem;
+  background: transparent;
+}
+.table th, .table-title {
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 800;
+  border-radius: 0.7rem 0.7rem 0 0;
+}
+.table td, .table-row {
+  background: #fff;
+  color: var(--text-main);
+  border-radius: 0.7rem;
+  box-shadow: 0 2px 8px rgba(30, 64, 175, 0.06);
+}
+::-webkit-scrollbar {
+  width: 10px;
+  background: #e0e7ef;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
+@media (max-width: 900px) {
+  .adopter-dashboard-main, .adopter-dashboard-content, .adopter-dashboard-header, .container, .profile-wrap, .requests-wrap, .favorites-container, .card, .details-table-container, .description-section { padding-left: 1rem; padding-right: 1rem; }
+  .adopter-categories { gap: 0.7rem; }
+}
+@media (max-width: 600px) {
+  .adopter-dashboard-main, .container, .profile-wrap, .requests-wrap, .favorites-container, .card, .details-table-container, .description-section { border-radius: 0; }
+  .adopter-dashboard-header, .adopter-dashboard-content { padding-left: 0.5rem; padding-right: 0.5rem; }
+  .adopter-categories { flex-direction: column; gap: 0.5rem; }
+}

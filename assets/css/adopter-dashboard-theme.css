@@ -1,0 +1,188 @@
+/* Pet Adopter Dashboard Theme (original) */
+body.adopter-dashboard-theme {
+  background: linear-gradient(120deg, #43cea2 0%, #185a9d 100%);
+  font-family: 'Montserrat', Arial, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.adopter-dashboard-main {
+  max-width: 1320px;
+  margin: 48px auto;
+  background: #f9f9f9;
+  border-radius: 36px;
+  box-shadow: 0 18px 48px rgba(24,90,157,0.13);
+  padding: 0 0 56px 0;
+  overflow: hidden;
+}
+.adopter-dashboard-header {
+  background: linear-gradient(120deg, #185a9d, #43cea2);
+  color: #fff;
+  padding: 64px 80px 44px 80px;
+  border-bottom-left-radius: 36px;
+  border-bottom-right-radius: 36px;
+  text-align: left;
+}
+.adopter-dashboard-header h1 {
+  margin: 0 0 14px 0;
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+.adopter-dashboard-header p {
+  font-size: 1.22rem;
+  opacity: 0.95;
+  margin: 0 0 32px 0;
+}
+.adopter-dashboard-header .cta-btn {
+  background: #fff;
+  border: none;
+  padding: 18px 54px;
+  border-radius: 32px;
+  font-weight: bold;
+  font-size: 1.18rem;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(67,206,162,0.13);
+  transition: 0.2s;
+  color: #185a9d;
+}
+.adopter-dashboard-header .cta-btn:hover {
+  background: #43cea2;
+  color: #fff;
+}
+.adopter-dashboard-content {
+  padding: 64px 80px 0 80px;
+}
+.adopter-stats-row {
+  display: flex;
+  gap: 44px;
+  margin-bottom: 54px;
+  flex-wrap: wrap;
+}
+.stat-link{display:block;text-decoration:none;color:inherit}
+.adopter-stat-card {
+  flex: 1 1 260px;
+  background: linear-gradient(120deg, #43cea2, #185a9d);
+  color: #fff;
+  border-radius: 24px;
+  padding: 44px 32px;
+  box-shadow: 0 4px 22px rgba(24,90,157,0.10);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 220px;
+  margin-bottom: 0;
+}
+.adopter-stat-card .stat-icon {
+  font-size: 2.7rem;
+  margin-bottom: 14px;
+}
+.adopter-stat-card .stat-label {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.adopter-stat-card .stat-value {
+  font-size: 2.4rem;
+  font-weight: 900;
+}
+.adopter-categories {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 54px;
+  flex-wrap: wrap;
+}
+.adopter-category {
+  background: #fff;
+  border-radius: 24px;
+  text-align: center;
+  padding: 32px 18px 18px 18px;
+  font-size: 1.18rem;
+  font-weight: 700;
+  min-width: 130px;
+  box-shadow: 0 2px 12px rgba(24,90,157,0.06);
+  flex: 1 1 130px;
+  transition: box-shadow 0.2s, background 0.2s;
+  cursor: pointer;
+  color: #185a9d;
+}
+.adopter-category:hover {
+  background: #43cea2;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(67,206,162,0.13);
+}
+.adopter-category span {
+  display: block;
+  margin-top: 14px;
+  font-size: 1.08rem;
+  font-weight: 500;
+}
+.adopter-section-title {
+  font-size: 1.55rem;
+  font-weight: 900;
+  margin-bottom: 34px;
+  color: #185a9d;
+}
+.adopter-pet-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 44px;
+}
+.adopter-pet-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 26px;
+  padding: 32px 32px 32px 24px;
+  gap: 32px;
+  box-shadow: 0 2px 12px rgba(24,90,157,0.06);
+  transition: box-shadow 0.2s;
+}
+.adopter-pet-card:hover {
+  box-shadow: 0 10px 32px rgba(67,206,162,0.13);
+}
+.adopter-pet-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 24px;
+  object-fit: cover;
+}
+.adopter-pet-card h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #185a9d;
+}
+.adopter-pet-card p {
+  margin: 0;
+  font-size: 1.18rem;
+  color: #555;
+}
+.adopter-pet-card .adopt-btn {
+  margin-top: 18px;
+  background: #43cea2;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 18px;
+  font-weight: 700;
+  font-size: 1.08rem;
+  transition: 0.2s;
+  box-shadow: 0 2px 8px rgba(67,206,162,0.13);
+  cursor: pointer;
+}
+.adopter-pet-card .adopt-btn:hover {
+  background: #185a9d;
+  color: #fff;
+}
+@media (max-width: 900px) {
+  .adopter-dashboard-main, .adopter-dashboard-content, .adopter-dashboard-header { padding-left: 18px; padding-right: 18px; }
+  .adopter-categories { gap: 16px; }
+  .adopter-pet-list { grid-template-columns: 1fr; }
+  .adopter-stats-row { flex-direction: column; gap: 22px; }
+}
+@media (max-width: 600px) {
+  .adopter-dashboard-main { border-radius: 0; }
+  .adopter-dashboard-header, .adopter-dashboard-content { padding-left: 8px; padding-right: 8px; }
+  .adopter-categories { flex-direction: column; gap: 8px; }
+}
